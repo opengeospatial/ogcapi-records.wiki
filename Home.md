@@ -4,4 +4,5 @@ Welcome to the wiki for the development of the CAT 4.0.
 
 ## Wiki pages
 
+* [Information Model](InformationModel)
 * [Query Syntax Analysis](QuerySyntaxAnalysis)
