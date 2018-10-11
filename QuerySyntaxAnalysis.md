@@ -9,7 +9,7 @@ Assumptions
 |------------|-------------------------------------------------------|-----------------------------|
 | bbox       | `bbox=minx,miny,maxx,maxy`                            | Do we assume 4326 for core? |
 | time       | `time=t1/t2` `time=t1/..` `time=../t2`                |                             |
-| identifier | `/collections/-/recordid` or `identifier=123` |                             |
+| identifier | `/collections/-/recordid` or `identifier=recordid` |                             |
 | property   | `propertyname=propertyvalue`                          |                             |
 | freetext   | `q=foo`                                               |                             |
 
