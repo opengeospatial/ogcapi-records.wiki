@@ -1,4 +1,6 @@
 # Overview
+This page provides a comparative analysis on various query
+requirements and capabilities.
 
 # Comparative Analysis
 
