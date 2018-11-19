@@ -1,0 +1,29 @@
+1. GraphQL 
+* [https://graphql.org/](https://graphql.org/)
+* [https://code.fb.com/core-data/graphql-a-data-query-language/](https://code.fb.com/core-data/graphql-a-data-query-language/)
+2. JSONiq
+* [http://jsoniq.org/](http://jsoniq.org/)
+3. json-ql
+* [https://github.com/winsonwq/json-ql](https://github.com/winsonwq/json-ql)
+4. JAQL
+* [https://en.wikipedia.org/wiki/Jaql](https://en.wikipedia.org/wiki/Jaql)
+5. JSONPath
+* [https://goessner.net/articles/JsonPath/](https://goessner.net/articles/JsonPath/)
+6. JSONata
+* [https://docs.jsonata.org/index.html](https://docs.jsonata.org/index.html)
+7. jslt
+* [https://github.com/schibsted/jslt](https://github.com/schibsted/jslt)
+8. MongoDB
+* [https://docs.mongodb.com/manual/tutorial/query-documents/](https://docs.mongodb.com/manual/tutorial/query-documents/)
+9. SoQL
+* [https://dev.socrata.com/docs/queries/](https://dev.socrata.com/docs/queries/)
+10. Elastic
+* [https://www.elastic.co/guide/en/elasticsearch/reference/1.4/_introducing_the_query_language.html](https://www.elastic.co/guide/en/elasticsearch/reference/1.4/_introducing_the_query_language.html)
+11. SOLR
+* [https://lucene.apache.org/solr/guide/7_1/json-query-dsl.html](https://lucene.apache.org/solr/guide/7_1/json-query-dsl.html)
+12. restdb.io
+* [https://restdb.io/docs/querying-with-the-api](https://restdb.io/docs/querying-with-the-api)
+13. json-query
+* [https://github.com/mmckegg/json-query](https://github.com/mmckegg/json-query)
+
+Interesting read: [https://blog.hasura.io/why-not-use-a-json-dsl-instead-of-graphql-d29f20cc97d2](https://blog.hasura.io/why-not-use-a-json-dsl-instead-of-graphql-d29f20cc97d2)
